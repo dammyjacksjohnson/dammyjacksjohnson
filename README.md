@@ -7,6 +7,7 @@ Now: founder of Prompt-Craft LLC — AI-enhanced instructional design. I run LOP
 Most of my production work was federal and isn't public. What's here is sanitized samples and personal builds that show how I work.
 
 - **Portfolio:** [dannyjackjohnson.com](https://dannyjackjohnson.com)
+- **Portfolio on GitHub Pages:** [dammyjacksjohnson.github.io](https://dammyjacksjohnson.github.io)
 - **LinkedIn:** [linkedin.com/in/dannyjackjohnson](https://www.linkedin.com/in/dannyjackjohnson)
 - **Email:** dannyjjohnson@me.com
 - **Location:** Crossville, TN / South Padre Island, TX — remote, US
